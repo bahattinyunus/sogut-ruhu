@@ -181,3 +181,7 @@ Bu projedeki araştırmalar ve metinler aşağıdaki temel akademik eserlerden f
 * **Neşri**, *Kitâb-ı Cihannümâ (Neşri Tarihi)*, Türk Tarih Kurumu Yayınları.
 * **Fernand Braudel**, *II. Felipe Döneminde Akdeniz ve Akdeniz Dünyası*, Doğu Batı Yayınları.
 * **George Pachymeres**, *Relations Historiques*, Ed: Albert Failler, Belles Lettres, Paris.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
